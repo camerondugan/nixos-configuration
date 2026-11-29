@@ -1,7 +1,8 @@
 {
-  flake.nixosModules.browser = {pkgs, ...}: {
+  flake.nixosModules.browser = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
-      brave
+      # brave
+      librewolf
     ];
   };
 }

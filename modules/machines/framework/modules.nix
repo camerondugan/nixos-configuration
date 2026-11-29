@@ -19,7 +19,7 @@
       shell
       rmtrash
       time-zone
-      scx
+      # scx
       keyd
       # Declare that this nixos system uses unfree software
       disks

@@ -1,5 +1,5 @@
 {
   flake.nixosModules.scx = {
-    services.scx.enable = true;
+    services.scx-loader.enable = true;
   };
 }
