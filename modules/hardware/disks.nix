@@ -3,6 +3,7 @@
     boot.kernelModules = [ "sg" ];
     environment.systemPackages = [
       pkgs.makemkv
+      pkgs.vlc
     ];
   };
 }
